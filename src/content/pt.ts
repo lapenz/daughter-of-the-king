@@ -78,7 +78,7 @@ export const pt: Content = {
         days: [
           {
             n: 1,
-            title: "Autoconhecimento: descobrindo quem você é em Deus",
+            title: "Descobrindo quem você é em Deus",
             verse: "Salmos 139:23-24",
             text: "O início da jornada. Olhar para dentro, reconhecer quem você se tornou e começar a descobrir quem Deus diz que você é.",
           },
@@ -146,7 +146,7 @@ export const pt: Content = {
           },
           {
             n: 11,
-            title: "Aprendendo a lidar com emoções e sentimentos",
+            title: "Aprendendo a lidar com as emoções",
             verse: "Salmos 42:11",
             text: "Aprender a reconhecer, acolher e regular as emoções, em vez de ignorá-las ou ser dominada por elas.",
           },
@@ -260,7 +260,7 @@ export const pt: Content = {
           {
             n: 26,
             title:
-              "Nada quebrado, nada faltando: encontrando plenitude em Cristo",
+              "Nada quebrado, nada faltando",
             verse: "Colossenses 2:10",
             text: "Compreender que nossa dignidade e nosso valor em Cristo não desaparecem quando ainda existem feridas a serem cuidadas.",
           },

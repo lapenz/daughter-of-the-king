@@ -77,7 +77,7 @@ export const en: Content = {
         days: [
           {
             n: 1,
-            title: "Self-knowledge: discovering who you are in God",
+            title: "Discovering who you are in God",
             verse: "Psalm 139:23-24",
             text: "The start of the journey. Looking inward, recognizing who you have become, and beginning to discover who God says you are.",
           },
@@ -145,7 +145,7 @@ export const en: Content = {
           },
           {
             n: 11,
-            title: "Learning to handle emotions and feelings",
+            title: "Learning to handle your emotions",
             verse: "Psalm 42:11",
             text: "Learning to recognize, welcome and regulate your emotions instead of ignoring them or being ruled by them.",
           },
@@ -257,7 +257,7 @@ export const en: Content = {
           },
           {
             n: 26,
-            title: "Nothing broken, nothing missing: finding wholeness in Christ",
+            title: "Nothing broken, nothing missing",
             verse: "Colossians 2:10",
             text: "Understanding that our dignity and worth in Christ don't disappear while there are still wounds to be cared for.",
           },
