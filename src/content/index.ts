@@ -10,6 +10,11 @@ export const hasLocale = (value: string): value is Locale =>
 const content = { pt, en };
 export const getContent = (locale: Locale) => content[locale];
 
+// Public address of the site. Change it here when the own domain
+// (e.g. https://filhadorei.com.br) is connected: sitemap, robots, llms.txt,
+// canonical links and structured data all read from it.
+export const SITE_URL = "https://filhadorei.netlify.app";
+
 // Where every "buy / start" button points. Replace with the real checkout
 // link (Kiwify, Hotmart, Stripe...) when it exists.
 export const CHECKOUT_URL = "#comecar";
@@ -42,7 +47,14 @@ export type Testimonial = {
 export type IncludedIcon = "book" | "sunrise" | "audio" | "video";
 
 export type Content = {
-  meta: { title: string; description: string };
+  meta: {
+    title: string;
+    description: string;
+    // Words people search for; used in the keywords tag and llms.txt
+    keywords: string[];
+    ogLocale: string;
+    ogImageAlt: string;
+  };
   brand: string;
   langSwitch: { label: string; href: string };
   images: {

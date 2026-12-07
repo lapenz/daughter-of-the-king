@@ -2,9 +2,25 @@ import type { Content } from "./index";
 
 export const en: Content = {
   meta: {
-    title: "Daughter of the King | Monique Della",
+    title: "Daughter of the King · Christian emotional healing mentorship for women | Monique Della",
     description:
-      "A mentorship in emotional healing, identity and faith. A 30-day Christian journey for women who want to stop repeating old patterns and start living with purpose.",
+      "A Christian mentorship in emotional healing, identity and faith for women. A 30-day online journey to break old patterns, heal childhood wounds and live with purpose as a daughter of God.",
+    keywords: [
+      "Christian mentorship for women",
+      "emotional healing",
+      "inner healing",
+      "identity in Christ",
+      "breaking patterns",
+      "childhood wounds",
+      "Christian self-discovery",
+      "30-day devotional",
+      "life purpose",
+      "woman of God",
+      "psychoanalysis and faith",
+      "Monique Della",
+    ],
+    ogLocale: "en_US",
+    ogImageAlt: "Daughter of the King: a woman receives a crown. A mentorship in emotional healing, identity and faith.",
   },
   brand: "Daughter of the King",
   langSwitch: { label: "Português", href: "/pt" },

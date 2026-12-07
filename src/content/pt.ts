@@ -2,9 +2,25 @@ import type { Content } from "./index";
 
 export const pt: Content = {
   meta: {
-    title: "Filha do Rei | Monique Della",
+    title: "Filha do Rei · Mentoria cristã de cura emocional para mulheres | Monique Della",
     description:
-      "Mentoria de cura emocional, identidade e fé. Uma jornada cristã de 30 dias para mulheres que desejam parar de repetir padrões e começar a viver com propósito.",
+      "Mentoria cristã de cura emocional, identidade e fé para mulheres. Uma jornada online de 30 dias para quebrar padrões, curar feridas da infância e viver com propósito como filha de Deus.",
+    keywords: [
+      "mentoria cristã para mulheres",
+      "cura emocional",
+      "cura interior",
+      "identidade em Cristo",
+      "quebra de padrões",
+      "feridas da infância",
+      "autoconhecimento cristão",
+      "devocional de 30 dias",
+      "propósito de vida",
+      "mulher de Deus",
+      "psicanálise e fé",
+      "Monique Della",
+    ],
+    ogLocale: "pt_BR",
+    ogImageAlt: "Filha do Rei: uma mulher recebe uma coroa. Mentoria de cura emocional, identidade e fé.",
   },
   brand: "Filha do Rei",
   langSwitch: { label: "English", href: "/en" },

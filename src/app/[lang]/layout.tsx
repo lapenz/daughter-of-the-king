@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Cormorant_Garamond, Jost } from "next/font/google";
 import { notFound } from "next/navigation";
-import { getContent, hasLocale, locales } from "@/content";
+import { getContent, hasLocale, locales, SITE_URL } from "@/content";
 import "../globals.css";
 
 const cormorant = Cormorant_Garamond({
@@ -25,11 +25,43 @@ export async function generateMetadata({
 }: LayoutProps<"/[lang]">): Promise<Metadata> {
   const { lang } = await params;
   if (!hasLocale(lang)) return {};
-  const { meta } = getContent(lang);
+  const { meta, brand } = getContent(lang);
+  const image = {
+    url: `/og/${lang}.jpg`,
+    width: 1200,
+    height: 630,
+    alt: meta.ogImageAlt,
+  };
   return {
+    metadataBase: new URL(SITE_URL),
     title: meta.title,
     description: meta.description,
-    alternates: { languages: { "pt-BR": "/pt", en: "/en" } },
+    keywords: meta.keywords,
+    authors: [{ name: "Monique Della" }],
+    creator: "Monique Della",
+    applicationName: brand,
+    category: lang === "pt" ? "Religião e espiritualidade" : "Religion and spirituality",
+    alternates: {
+      canonical: `/${lang}`,
+      languages: { "pt-BR": "/pt", en: "/en", "x-default": "/pt" },
+    },
+    openGraph: {
+      type: "website",
+      url: `/${lang}`,
+      siteName: brand,
+      title: meta.title,
+      description: meta.description,
+      locale: meta.ogLocale,
+      alternateLocale: lang === "pt" ? ["en_US"] : ["pt_BR"],
+      images: [image],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: meta.title,
+      description: meta.description,
+      images: [image],
+    },
+    robots: { index: true, follow: true },
   };
 }
 

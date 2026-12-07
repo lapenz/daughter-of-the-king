@@ -9,6 +9,7 @@ import {
   FramedImage,
   LineIcon,
 } from "@/components/ui";
+import { JsonLd } from "@/components/JsonLd";
 import { SignupForm } from "@/components/SignupForm";
 import coroacao from "../../../public/images/coroacao.jpg";
 import meninaSombra from "../../../public/images/menina-sombra.jpg";
@@ -20,6 +21,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
 
   return (
     <>
+      <JsonLd lang={lang} />
       {/* Header + hero, with the crowning image as a soft background */}
       <section className="relative overflow-hidden bg-plum-950 text-cream">
         <Image
