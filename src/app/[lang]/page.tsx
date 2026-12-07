@@ -9,6 +9,7 @@ import {
   FramedImage,
   LineIcon,
 } from "@/components/ui";
+import { SignupForm } from "@/components/SignupForm";
 import coroacao from "../../../public/images/coroacao.jpg";
 import meninaSombra from "../../../public/images/menina-sombra.jpg";
 
@@ -333,9 +334,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
           <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-cream/75">
             {c.final.body}
           </p>
-          <div className="mt-12">
-            <CtaButton href={CHECKOUT_URL}>{c.final.cta}</CtaButton>
-          </div>
+          <SignupForm text={c.signup} submitLabel={c.final.cta} />
         </div>
       </section>
 

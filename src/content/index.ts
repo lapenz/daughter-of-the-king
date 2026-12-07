@@ -14,6 +14,10 @@ export const getContent = (locale: Locale) => content[locale];
 // link (Kiwify, Hotmart, Stripe...) when it exists.
 export const CHECKOUT_URL = "#comecar";
 
+// Web3Forms access key: every signup from the form is emailed to the address
+// registered with this key at web3forms.com. It is meant to be public.
+export const WEB3FORMS_KEY = "ba1407bf-a800-4dbc-89cf-38d4beda4266";
+
 export type Day = {
   n: number;
   title: string;
@@ -100,6 +104,19 @@ export type Content = {
     title: string;
     body: string;
     cta: string;
+  };
+  signup: {
+    name: string;
+    email: string;
+    phone: string;
+    phonePlaceholder: string;
+    phoneHint: string;
+    consent: string;
+    sending: string;
+    success: string;
+    fixFields: string;
+    error: string;
+    errors: { name: string; email: string; phone: string; consent: string };
   };
   footer: string;
 };

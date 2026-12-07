@@ -310,7 +310,7 @@ export const en: Content = {
       },
       {
         icon: "video",
-        title: "Weekly live meetings",
+        title: "Weekly online meetings",
         text: "One 1-hour online meeting every week.",
       },
     ],
@@ -338,7 +338,7 @@ export const en: Content = {
       },
       {
         q: "How do the weekly meetings work?",
-        a: "Once a week there is a live, 1-hour online meeting.",
+        a: "Once a week there is a 1-hour online meeting.",
       },
       {
         q: "Do I need to follow the days in order?",
@@ -359,6 +359,25 @@ export const en: Content = {
     title: "God can write new chapters.",
     body: "Thirty days to find your way back to who God says you are, and to begin living with faith, purpose and freedom.",
     cta: "I want to write a new story",
+  },
+  signup: {
+    name: "Full name",
+    email: "Email",
+    phone: "Phone (WhatsApp)",
+    phonePlaceholder: "+1 555 123 4567",
+    phoneHint: "Include your country code, e.g. +1, +44, +55",
+    consent:
+      "I agree to receive emails and messages about the Daughter of the King mentorship. I can unsubscribe at any time.",
+    sending: "Sending…",
+    success: "Thank you! You're on the list. We'll be in touch soon.",
+    fixFields: "Please check the highlighted fields.",
+    error: "Something went wrong. Please try again in a moment.",
+    errors: {
+      name: "Please enter your name.",
+      email: "Please enter a valid email address.",
+      phone: "Please enter your phone number with country code.",
+      consent: "Please tick this box to continue.",
+    },
   },
   footer: "Daughter of the King · Monique Della",
 };

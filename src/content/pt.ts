@@ -313,7 +313,7 @@ export const pt: Content = {
       },
       {
         icon: "video",
-        title: "Encontros semanais ao vivo",
+        title: "Encontros semanais online",
         text: "Um encontro por semana, de 1 hora, online.",
       },
     ],
@@ -341,7 +341,7 @@ export const pt: Content = {
       },
       {
         q: "Como funcionam os encontros semanais?",
-        a: "Uma vez por semana acontece um encontro online, ao vivo, de 1 hora.",
+        a: "Uma vez por semana acontece um encontro online de 1 hora.",
       },
       {
         q: "Preciso seguir a ordem dos dias?",
@@ -362,6 +362,25 @@ export const pt: Content = {
     title: "Deus pode escrever novos capítulos.",
     body: "Trinta dias para se reencontrar com quem Deus diz que você é, e começar a viver com fé, propósito e liberdade.",
     cta: "Quero escrever uma nova história",
+  },
+  signup: {
+    name: "Nome completo",
+    email: "E-mail",
+    phone: "Telefone (WhatsApp)",
+    phonePlaceholder: "+55 11 91234-5678",
+    phoneHint: "Com o código do país, por exemplo +55, +351, +1",
+    consent:
+      "Aceito receber e-mails e mensagens sobre a mentoria Filha do Rei. Posso cancelar quando quiser.",
+    sending: "Enviando…",
+    success: "Obrigada! Seu nome está na lista. Em breve entraremos em contato.",
+    fixFields: "Confira os campos destacados.",
+    error: "Não foi possível enviar. Tente de novo em instantes.",
+    errors: {
+      name: "Escreva seu nome.",
+      email: "Escreva um e-mail válido.",
+      phone: "Escreva seu telefone com o código do país.",
+      consent: "Marque esta opção para continuar.",
+    },
   },
   footer: "Filha do Rei · Monique Della",
 };

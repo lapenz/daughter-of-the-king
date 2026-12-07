@@ -42,3 +42,4 @@ next-env.d.ts
 
 # E-book (paid product) — never publish to the public repo
 /ebook/
+/devocional/
