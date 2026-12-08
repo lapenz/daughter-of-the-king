@@ -320,9 +320,9 @@ export const en: Content = {
         text: "One devotional a day, from the awakening to the new beginning.",
       },
       {
-        icon: "audio",
-        title: "30 prayers, written and in audio",
-        text: "A prayer for each day, to read or listen to wherever you are.",
+        icon: "pen",
+        title: "30 written prayers",
+        text: "A prayer for each day, to read and pray wherever you are.",
       },
       {
         icon: "video",
@@ -346,7 +346,7 @@ export const en: Content = {
     items: [
       {
         q: "What is included in the mentorship?",
-        a: "An e-book with Monique's story, 30 days of devotionals, 30 prayers written and in audio, and one 1-hour online meeting every week.",
+        a: "An e-book with Monique's story, 30 days of devotionals, 30 written prayers, and one 1-hour online meeting every week.",
       },
       {
         q: "How long is the journey?",

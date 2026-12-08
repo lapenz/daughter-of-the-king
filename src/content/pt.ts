@@ -323,9 +323,9 @@ export const pt: Content = {
         text: "Um devocional por dia, do despertar ao novo começo.",
       },
       {
-        icon: "audio",
-        title: "30 orações escritas e em áudio",
-        text: "Uma oração para cada dia, para ler ou ouvir onde estiver.",
+        icon: "pen",
+        title: "30 orações escritas",
+        text: "Uma oração para cada dia, para ler e orar onde estiver.",
       },
       {
         icon: "video",
@@ -349,7 +349,7 @@ export const pt: Content = {
     items: [
       {
         q: "O que está incluso na mentoria?",
-        a: "Um e-book com a história da Monique, 30 dias de devocional, 30 orações escritas e em áudio e um encontro online por semana, de 1 hora.",
+        a: "Um e-book com a história da Monique, 30 dias de devocional, 30 orações escritas e um encontro online por semana, de 1 hora.",
       },
       {
         q: "Quanto tempo dura a jornada?",

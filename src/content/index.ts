@@ -44,7 +44,7 @@ export type Testimonial = {
   detail?: string;
 };
 
-export type IncludedIcon = "book" | "sunrise" | "audio" | "video";
+export type IncludedIcon = "book" | "sunrise" | "pen" | "video";
 
 export type Content = {
   meta: {

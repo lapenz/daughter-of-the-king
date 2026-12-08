@@ -69,11 +69,11 @@ const iconPaths: Record<string, ReactNode> = {
       <path d="M12 4v4M4.9 9.9l1.4 1.4M19.1 9.9l-1.4 1.4M2 14h2M20 14h2" />
     </>
   ),
-  audio: (
+  pen: (
     <>
-      <path d="M4 15v-3a8 8 0 0 1 16 0v3" />
-      <rect x="3" y="14" width="4" height="6" rx="1.5" />
-      <rect x="17" y="14" width="4" height="6" rx="1.5" />
+      <path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L8 18l-4 1 1-4Z" />
+      <path d="M14.5 5.5l3 3" />
+      <path d="M12 20h8" />
     </>
   ),
   video: (
