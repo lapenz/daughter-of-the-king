@@ -186,9 +186,9 @@ export const en: Content = {
           },
           {
             n: 14,
-            title: "The beauty of maturity",
-            verse: "James 1:4",
-            text: "Discovering how emotional and spiritual growth changes the way you respond to circumstances.",
+            title: "When the past breaks into the present",
+            verse: "Psalm 94:19",
+            text: "Recognizing the triggers that bring old wounds back to life, and learning to return to the present with God's comfort.",
           },
           {
             n: 15,
@@ -254,9 +254,9 @@ export const en: Content = {
           },
           {
             n: 24,
-            title: "Let your light shine",
-            verse: "Matthew 5:14-16",
-            text: "Regaining the courage to express yourself, recognize your worth and let your gifts come through.",
+            title: "When the fear of abandonment chooses for you",
+            verse: "Psalm 27:10",
+            text: "Understanding why we are drawn to relationships that repeat old wounds, and discovering that in God you are never forsaken.",
           },
         ],
       },
@@ -279,15 +279,15 @@ export const en: Content = {
           },
           {
             n: 27,
-            title: "Believe in the potential God placed in you",
-            verse: "2 Timothy 1:7",
-            text: "Facing the fear of starting over and recognizing abilities that may have been forgotten or diminished.",
+            title: "Scars that tell God's story",
+            verse: "John 20:27",
+            text: "Looking at wounds that have already healed without shame, as signs of God's faithfulness in your story.",
           },
           {
             n: 28,
-            title: "Talents and gifts to serve",
-            verse: "1 Peter 4:10",
-            text: "Discovering how your talents, experiences and skills can be used to serve others and build a meaningful life.",
+            title: "Comforted to comfort",
+            verse: "2 Corinthians 1:3-4",
+            text: "Discovering how the pain God has healed can become comfort and hope for other women.",
           },
           {
             n: 29,

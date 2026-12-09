@@ -187,9 +187,9 @@ export const pt: Content = {
           },
           {
             n: 14,
-            title: "A beleza da maturidade",
-            verse: "Tiago 1:4",
-            text: "Descobrir como o amadurecimento emocional e espiritual transforma a maneira de reagir às circunstâncias.",
+            title: "Quando o passado invade o presente",
+            verse: "Salmos 94:19",
+            text: "Reconhecer os gatilhos que trazem de volta antigas feridas e aprender a voltar ao presente com a consolação de Deus.",
           },
           {
             n: 15,
@@ -255,9 +255,9 @@ export const pt: Content = {
           },
           {
             n: 24,
-            title: "Deixe a sua luz brilhar",
-            verse: "Mateus 5:14-16",
-            text: "Recuperar a coragem de se expressar, reconhecer seu valor e permitir que seus dons se manifestem.",
+            title: "O medo do abandono que escolhe por você",
+            verse: "Salmos 27:10",
+            text: "Entender por que buscamos relações que repetem antigas feridas e descobrir que, em Deus, você nunca está desamparada.",
           },
         ],
       },
@@ -282,15 +282,15 @@ export const pt: Content = {
           },
           {
             n: 27,
-            title: "Acredite no potencial que Deus colocou em você",
-            verse: "2 Timóteo 1:7",
-            text: "Enfrentar o medo de recomeçar e reconhecer capacidades que podem ter sido esquecidas ou diminuídas.",
+            title: "Cicatrizes que contam a história de Deus",
+            verse: "João 20:27",
+            text: "Olhar para as feridas que já foram curadas sem vergonha, como sinais da fidelidade de Deus na sua história.",
           },
           {
             n: 28,
-            title: "Talentos e habilidades para servir",
-            verse: "1 Pedro 4:10",
-            text: "Descobrir como talentos, experiências e habilidades podem ser usados para servir a outras pessoas e construir uma vida com significado.",
+            title: "Consolada para consolar",
+            verse: "2 Coríntios 1:3-4",
+            text: "Descobrir como a dor que Deus curou pode se tornar consolo e esperança para outras mulheres.",
           },
           {
             n: 29,
